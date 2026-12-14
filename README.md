@@ -13,14 +13,16 @@
 
 I used to spend about eight hours a month on bookkeeping across two companies, even though I already had a bookkeeper. I’ve since built an AI agent to do most of that work.
 
-If you’re wondering where to start in your own business, these two skills give your AI a way to work through that question with you. Each is a short set of instructions you can read, copy or save for next time.
+If you’re wondering where to start in your own business, pick the question that feels most familiar. Each skill gives your AI a method to follow, a situation to rehearse and a report you can bring back next time.
 
 ## Choose a skill
 
 | If you keep thinking… | Start here | What you can use today |
 | --- | --- | --- |
 | “I’d take a week off if I could leave my phone alone.” | [**Founder Absence Test**](#01-founder-absence-test) | A handoff note and a rehearsal for the request most likely to bring you back. |
-| “I’m doing this again. Is it worth automating?” | [**Automation First Step**](#02-automation-first-step) | A rule you can try with your current tools and a test for deciding whether to keep it. |
+| “I’m doing this again. Is it worth automating?” | [**Automation Opportunity Finder**](#02-automation-opportunity-finder) | A rule you can try with your current tools and a test for deciding whether to keep it. |
+| “Do I really need both subscriptions?” | [**AI Stack Optimizer**](#03-ai-stack-optimizer) | A cost comparison and a trial before you switch. |
+| “What if our backup fails too?” | [**Business Dependency Audit**](#04-business-dependency-audit) | A map of shared dependencies and a recovery rehearsal. |
 
 ## Try it in a chat
 
@@ -47,7 +49,7 @@ Draft a handoff and show me where it might break.
 
 Working solo? The skill drafts a message to send before you leave and a short list of what to pick up when you return.
 
-### 02. Automation First Step
+### 02. Automation Opportunity Finder
 
 [Read the skill instructions](skills/automation-first-step/SKILL.md) · [Try the browser audit](https://jannismoore.com/automation-audit)
 
@@ -71,7 +73,38 @@ If someone says “probably Thursday,” the date stays unknown. Leave it out of
 
 **Keep it or drop it?** Over the next three Fridays, keep the note if it saves a follow-up at least twice without adding review or introducing mistakes. If it creates extra work, go back to the old process and change the question that failed.
 
-[Explore both fictional cases and the evaluation checklist →](EXAMPLES.md)
+### 03. AI Stack Optimizer
+
+[Read the skill instructions](skills/ai-stack-optimizer/SKILL.md) · [Try the browser audit](https://jannismoore.com/ai-stack-review)
+
+```text
+Where am I paying twice for the same job?
+Show me what I would lose by switching and how to test it first.
+```
+
+**Example** · A $360 annual transcription plan looks redundant. The replacement needs an $8 monthly add-on and $40 to migrate. That leaves **$224 in potential first-year savings** after switching. If the replacement mixes up who made each decision, keep the current tool. [See the trial](examples/ai-stack-optimizer.md).
+
+### 04. Business Dependency Audit
+
+[Read the skill instructions](skills/business-dependency-audit/SKILL.md) · [Try the browser audit](https://jannismoore.com/dependency-audit)
+
+```text
+Take one thing my business promises customers.
+If the usual way of delivering it failed, would the backup hold up?
+```
+
+**Example** · Your backup spreadsheet pulls from the same feed as the dashboard. Even with an independent copy, switching takes 30 minutes. At six orders per hour you could handle **nine of twelve orders** before the deadline. [See the recovery rehearsal](examples/business-dependency-audit.md).
+
+## Take the next step
+
+| Ask for | What changes |
+| --- | --- |
+| A quick check | One decision, one usable draft and a test. |
+| A deeper assessment | The AI compares evidence, flags assumptions and fills in a Markdown report. Include the guide and report from the skill folder if you’re copying by hand. |
+| Implementation | Ask for a desk note, workflow brief, switching trial or recovery card you can use today. |
+| A review | Bring the old report and what happened. Ask which findings changed and what to reverse. |
+
+I look at **Return** and **Independence** separately. If a change saves you three hours a week but leaves your whole business dependent on one provider, it’s worth seeing both sides before deciding. [How I score changes](https://jannismoore.com/scoring) · [All four worked reports and evaluation cases](EXAMPLES.md)
 
 ## Install a skill
 
@@ -90,7 +123,15 @@ npx skills add /path/to/freehold-skills --skill founder-absence-test
 npx skills add /path/to/freehold-skills --skill automation-first-step
 ```
 
-Choose your agent when prompted. Try the matching question above in a new conversation. [Skills CLI documentation](https://skills.sh/docs)
+```sh
+npx skills add /path/to/freehold-skills --skill ai-stack-optimizer
+```
+
+```sh
+npx skills add /path/to/freehold-skills --skill business-dependency-audit
+```
+
+Automation Opportunity Finder keeps its original installation name, `automation-first-step`. Choose your agent when prompted. Try the matching question above in a new conversation. [Skills CLI documentation](https://skills.sh/docs)
 
 </details>
 
@@ -99,14 +140,10 @@ Choose your agent when prompted. Try the matching question above in a new conver
 
 Copy one folder from [skills/](skills/) into your agent’s skills directory. Keep the folder name and its `SKILL.md` together.
 
-For a client that accepts ZIP uploads, run the matching command from the root of this checkout on macOS or Linux.
+For a client that accepts ZIP uploads, create an archive from a committed skill folder with Git. Substitute your chosen folder name in both places.
 
 ```sh
-(cd skills && zip -X ../founder-absence-test.zip founder-absence-test/SKILL.md)
-```
-
-```sh
-(cd skills && zip -X ../automation-first-step.zip automation-first-step/SKILL.md)
+git archive --format=zip --output=founder-absence-test.zip HEAD:skills founder-absence-test
 ```
 
 Upload the resulting ZIP from the repository root. Each archive contains one skill.
@@ -117,7 +154,7 @@ Upload the resulting ZIP from the repository root. Each archive contains one ski
 
 The skills use context available in your chat. If there’s little to go on, your AI can make a labeled assumption or ask a short question. A fictional example is enough to get started.
 
-Each skill is one Markdown file. Neither includes scripts, tracking or a connection to Freehold. Your AI provider handles the conversation under its own settings. The installer has separate telemetry settings. You decide what to share, send or change.
+Each folder contains the skill, a guide and a report template. The automation folder also includes an optional offline Python calculator. No skill requires a Freehold login or sends your answers to us. Your AI provider handles the conversation under its own settings. The installer has separate telemetry settings. You decide what to share, send or change.
 
 ## About Jannis
 
@@ -129,4 +166,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub>Private preview · 0.1.0 · All rights reserved pending a release license.</sub>
+<sub>Private preview · <a href="CHANGELOG.md">0.2.0</a> · All rights reserved pending a release license.</sub>

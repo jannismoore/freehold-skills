@@ -1,0 +1,13 @@
+{
+  "name": "jannismoore-freehold",
+  "metadata": { "description": "Freehold Founder Skills by Jannis Moore" },
+  "owner": { "name": "Jannis Moore" },
+  "plugins": [
+    {
+      "name": "freehold",
+      "source": "./",
+      "description": "Four practical founder skills for time off, workflow automation, software costs and business continuity.",
+      "category": "productivity"
+    }
+  ]
+}

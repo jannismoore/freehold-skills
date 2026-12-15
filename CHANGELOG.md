@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.3.0 · Claude Code marketplace
+
+- Install all four skills as one Freehold plugin directly from GitHub.
+- Individual skill folders and installation names stay the same.
+
 ## 0.2.0 · Public release
 
 - Install directly from GitHub. Each skill includes the MIT license.

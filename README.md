@@ -108,6 +108,27 @@ I look at **Return** and **Independence** separately. If a change saves you thre
 
 ## Install a skill
 
+### Claude Code
+
+Install all four skills as one plugin from the Freehold marketplace. Run this inside Claude Code.
+
+```text
+/plugin install freehold --marketplace jannismoore/freehold-skills
+```
+
+If your version uses two steps, run `/plugin marketplace add jannismoore/freehold-skills` and then `/plugin install freehold@jannismoore-freehold`. Start a new session and try one of these prompts.
+
+| Command | Try it with |
+| --- | --- |
+| `/freehold:founder-absence-test` | I run a studio alone. Rehearse a week away with a client deadline on Thursday. |
+| `/freehold:automation-first-step` | I chase missing dates every Friday. Help me test a better routine. |
+| `/freehold:ai-stack-optimizer` | Compare two transcription tools without losing speaker labels. |
+| `/freehold:business-dependency-audit` | My backup dashboard uses the same feed. Test a fallback on paper. |
+
+[Browse examples and download individual skills](https://jannismoore.com/skills). No API key, connector or Freehold account is required. The optional time calculator needs Python 3. The same calculation works in chat.
+
+### Other agents and individual skills
+
 Run this in your project to choose the skills you want and the agent you use.
 
 ```sh
@@ -172,4 +193,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub><a href="CHANGELOG.md">0.2.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+<sub><a href="CHANGELOG.md">0.3.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

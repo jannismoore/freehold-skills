@@ -1,11 +1,17 @@
 {
   "name": "freehold",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Rehearse a founder’s time off, prioritize automations, compare software costs and test backup plans. Get a handoff, workflow brief, switching trial or recovery plan with optional Freehold Intelligence checks.",
   "author": { "name": "Jannis Moore", "url": "https://jannismoore.com/about" },
   "privacyPolicyUrl": "https://jannismoore.com/privacy",
   "homepage": "https://jannismoore.com/skills",
   "repository": "https://github.com/jannismoore/freehold-skills",
   "license": "MIT",
+  "mcpServers": {
+    "freehold-intelligence": {
+      "type": "http",
+      "url": "https://jannismoore.com/mcp/public"
+    }
+  },
   "keywords": ["founders", "operations", "automation", "productivity", "business-continuity"]
 }

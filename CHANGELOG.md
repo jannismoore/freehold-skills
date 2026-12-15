@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.4.1 · Claude connector
+
+- Declare the public Freehold Intelligence server over HTTPS. No shell command, local dependency or account credential is required.
+
 ## 0.4.0 · Optional Freehold Intelligence checks
 
 - Use an already connected public MCP server on request. Check coverage first and match notices inside the chat.

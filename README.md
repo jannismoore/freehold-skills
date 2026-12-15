@@ -146,7 +146,7 @@ If you ask for a check and have Freehold Intelligence connected, your AI can com
 | Business Dependency Audit | A change that could disrupt both the main path and its backup |
 | Founder Absence Test | A retirement date that overlaps a planned handoff |
 
-The optional public connector uses Streamable HTTP at `https://jannismoore.com/mcp/public`. No API key is required. Service rollout is pending. This release uses an existing connection if available.
+The optional public connector uses Streamable HTTP at `https://jannismoore.com/mcp/public`. No API key is required. The Claude plugin declares this server. Your client may contact it during setup or tool discovery. You can decline the connection and use all four skills offline. Standalone skill downloads require a separately configured connection for provider checks.
 
 The check calls `get_provider_directory` and, for relevant coverage, `get_public_changes` with empty arguments. The server receives standard connection information and tool requests. Matching happens in your chat. A missing notice is inconclusive. [Privacy](https://jannismoore.com/privacy)
 
@@ -166,4 +166,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub><a href="CHANGELOG.md">0.4.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+<sub><a href="CHANGELOG.md">0.4.1</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

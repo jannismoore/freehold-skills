@@ -4,9 +4,9 @@ Trace only supported paths. Two different vendors can require the same data feed
 
 ## Time and capacity
 
-For sequential steps add detection, decision, switching and first delivery delays. For parallel branches use the longest required path. Do not double count work. Compare against the actual window. For a queue, estimate capacity after switching and compare with demand plus backlog. If throughput cannot catch up, define which minimum subset must be protected. When arrival rate is unknown give a break-even rate.
+For sequential steps add detection, decision, switching and first delivery delays. For parallel branches use the longest required path. Do not double count work. Compare against the time available. For a queue, estimate capacity after switching and compare with demand plus backlog. If throughput cannot catch up, define which minimum subset must be protected. When arrival rate is unknown give a break-even rate.
 
-## Tabletop script
+## Tabletop rehearsal
 
 At the trigger, name the person entitled to declare fallback, the minimum acceptable output, required inputs and destination. Introduce a missing shared resource. Ask what still works. If blocked, choose an independent route or advance preparation. Reconcile held items and duplicates when the original path returns. Define the signal for returning to normal. Distinguish rehearsed on paper from verified in practice.
 

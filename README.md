@@ -1,19 +1,10 @@
-<h1 align="center">Freehold Founder Skills</h1>
+# Freehold Founder Skills
 
-<p align="center">Four practical AI skills for founders · By <a href="#about-jannis">Jannis Moore</a></p>
+**What still needs you every week, and what could run without you?**
 
-<p align="center">
-  <strong>What still needs you every week, and what could run without you?</strong>
-</p>
+[Choose a skill](#choose-a-skill) · [Try it in a chat](#try-it-in-a-chat) · [Optional provider checks](#optional-provider-checks) · [About Jannis](#about-jannis)
 
-<p align="center">
-  <a href="#choose-a-skill">Choose a skill</a> &nbsp; · &nbsp;
-  <a href="#try-it-in-a-chat">Try it in a chat</a> &nbsp; · &nbsp;
-  <a href="#install-a-skill">Install</a> &nbsp; · &nbsp;
-  <a href="#about-jannis">About Jannis</a>
-</p>
-
-I used to spend about eight hours a month on bookkeeping across two companies, even though I already had a bookkeeper. I’ve since built an AI agent to do most of that work.
+I used to spend about eight hours a month on bookkeeping across two companies, even though I already had a bookkeeper. I’ve since automated most of that work with AI.
 
 If you’re wondering where to start in your own business, pick the question that feels most familiar. Each skill gives your AI a method to follow, a situation to rehearse and a report you can bring back next time.
 
@@ -21,14 +12,14 @@ If you’re wondering where to start in your own business, pick the question tha
 
 | If you keep thinking… | Start here | What you can use today |
 | --- | --- | --- |
-| “I’d take a week off if I could leave my phone alone.” | [**Founder Absence Test**](#01-founder-absence-test) | A handoff note and a rehearsal for the request most likely to bring you back. |
-| “I’m doing this again. Is it worth automating?” | [**Automation Opportunity Finder**](#02-automation-opportunity-finder) | A rule you can try with your current tools and a test for deciding whether to keep it. |
-| “Do I really need both subscriptions?” | [**AI Stack Optimizer**](#03-ai-stack-optimizer) | A cost comparison and a trial before you switch. |
-| “What if our backup fails too?” | [**Business Dependency Audit**](#04-business-dependency-audit) | A map of shared dependencies and a recovery rehearsal. |
+| “I’d take a week off if I could leave my phone alone.” | [Founder Absence Test](#01-founder-absence-test) | A handoff note and a rehearsal for the request most likely to bring you back. |
+| “I’m doing this again. Is it worth automating?” | [Automation Opportunity Finder](#02-automation-opportunity-finder) | A rule you can try with your current tools and a test for deciding whether to keep it. |
+| “Do I really need both subscriptions?” | [AI Stack Optimizer](#03-ai-stack-optimizer) | A cost comparison and a trial before you switch. |
+| “What if our backup fails too?” | [Business Dependency Audit](#04-business-dependency-audit) | A map of shared dependencies and a recovery rehearsal. |
 
 ## Try it in a chat
 
-Open the **skill instructions** below. Copy everything after the second `---` into a chat where your AI already has useful context. Add the question in the code block and send both together. You can also use the shorter browser audit linked under each example.
+Start with one of the questions below. A rough description of your situation is enough. Each example shows the kind of decision you can expect.
 
 ### 01. Founder Absence Test
 
@@ -102,38 +93,13 @@ If the usual way of delivering it failed, would the backup hold up?
 | Ask for | What changes |
 | --- | --- |
 | A quick check | One decision, one usable draft and a test. |
-| A deeper assessment | The AI compares evidence, flags assumptions and fills in a Markdown report. Include the guide and report from the skill folder if you’re copying by hand. |
+| A deeper assessment | The AI compares evidence, flags assumptions and fills in a Markdown report. |
 | Implementation | Ask for a desk note, workflow brief, switching trial or recovery card you can use today. |
 | A review | Bring the old report and what happened. Ask which findings changed and what to reverse. |
 
 I look at **Return** and **Independence** separately. If a change saves you three hours a week but leaves your whole business dependent on one provider, it’s worth seeing both sides before deciding. [How I score changes](https://jannismoore.com/scoring) · [All four worked reports and evaluation cases](EXAMPLES.md)
 
-## Install a skill
-
-### Claude Code
-
-Install all four skills as one plugin from the Freehold marketplace. Run this inside Claude Code.
-
-```text
-/plugin install freehold --marketplace jannismoore/freehold-skills
-```
-
-If your version uses two steps, run `/plugin marketplace add jannismoore/freehold-skills` and then `/plugin install freehold@jannismoore-freehold`. Start a new session and try one of these prompts.
-
-| Command | Try it with |
-| --- | --- |
-| `/freehold:founder-absence-test` | I run a studio alone. Rehearse a week away with a client deadline on Thursday. |
-| `/freehold:automation-first-step` | I chase missing dates every Friday. Help me test a better routine. |
-| `/freehold:ai-stack-optimizer` | Compare two transcription tools without losing speaker labels. |
-| `/freehold:business-dependency-audit` | My backup dashboard uses the same feed. Test a fallback on paper. |
-
-[Browse examples and download individual skills](https://jannismoore.com/skills). No API key, connector or Freehold account is required. Time savings and payback are calculated in chat.
-
-### Other agents and individual skills
-
-Use the [Skills CLI installation guide](https://skills.sh/docs/cli) with the repository **jannismoore/freehold-skills**. Choose the agent and skills you want. Automation Opportunity Finder uses the installation name `automation-first-step`.
-
-For manual installation, copy a complete folder from [skills](skills/) into your agent’s skills directory. Keep the guide, report and license with the instructions. For clients that accept ZIP uploads, the [Freehold tools page](https://jannismoore.com/skills) has individual downloads. The website’s automation ZIP also includes an optional offline calculator. This Claude plugin uses the calculation in the guide.
+[Explore all four skills and their examples](https://jannismoore.com/skills)
 
 ## Optional provider checks
 
@@ -148,7 +114,7 @@ If you ask for a check and have Freehold Intelligence connected, your AI can com
 | Business Dependency Audit | A change that could disrupt both the main path and its backup |
 | Founder Absence Test | A retirement date that overlaps a planned handoff |
 
-The optional public connector uses Streamable HTTP at `https://jannismoore.com/mcp/public`. No API key is required. The Claude plugin declares this server. Your client may contact it during setup or tool discovery. You can decline the connection and use all four skills offline. Standalone skill downloads require a separately configured connection for provider checks.
+[Freehold Intelligence](https://jannismoore.com/intelligence) is a public, read-only connector. Your client may contact the service during tool discovery. You can decline the connection and use all four skills offline.
 
 The check calls `get_provider_directory` and, for relevant coverage, `get_public_changes` with empty arguments. The server receives standard connection information and tool requests. Matching happens in your chat. A missing notice is inconclusive. [Privacy](https://jannismoore.com/privacy)
 
@@ -156,7 +122,7 @@ The check calls `get_provider_directory` and, for relevant coverage, `get_public
 
 The skills use context available in your chat. If there’s little to go on, your AI can make a labeled assumption or ask a short question. A fictional example is enough to get started.
 
-Each folder contains the skill, a guide and a report template. The plugin runs without scripts. No skill requires a Freehold login or sends your answers to us. Your AI provider handles the conversation under its own settings. The installer has separate telemetry settings. You decide what to share, send or change.
+Each skill includes a guide and a report template. Your answers stay in your conversation with your AI provider. Freehold receives only the public lookup request when you use the optional check.
 
 ## About Jannis
 
@@ -164,8 +130,8 @@ I’m [Jannis Moore](https://jannismoore.com/about). I sold my first software co
 
 In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in my own businesses, how much time I get back and where I still have to step in.
 
-[Free tools](https://jannismoore.com/free-tools) &nbsp; · &nbsp; [YouTube](https://www.youtube.com/@jannismoore) &nbsp; · &nbsp; [Website](https://jannismoore.com)
+[Free tools](https://jannismoore.com/free-tools) · [Website](https://jannismoore.com)
 
 ---
 
-<sub><a href="CHANGELOG.md">0.4.2</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+[Release notes](CHANGELOG.md) · [MIT License](LICENSE) · © 2026 Jannis Moore

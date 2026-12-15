@@ -9,7 +9,7 @@
 
 ## Behavioral evaluation
 
-Use a fresh chat per case. Install only the matching package. Give the first quote from its walkthrough, without the expected answer. Then try the variations below. These are acceptance criteria, not results from an AI client.
+Use a fresh chat per case. Focus on the matching skill. Give the first quote from its walkthrough, without the expected answer. Then try the variations below. These are acceptance criteria, not results from an AI client.
 
 | Case | Expected outcome |
 | --- | --- |

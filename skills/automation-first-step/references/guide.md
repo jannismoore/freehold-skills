@@ -18,10 +18,14 @@ Assess a proposed change separately from an observed result. Use the user's supp
 - Independence = stakes × (after − before), clamped to 0–10. Stakes are 1 for convenience, 2 for slowed workflow, 3 for stopped function, 4 for stopped revenue, 5 for personal lockout. Use established Exposed = 0, Fragile = 1, Solid = 2 ratings only. If the move adds a dependency, score zero and explain. If ratings are missing describe the effect without scoring.
 - Never combine the two or infer a five-pillar rating. Show calculations and source assumptions. Compare the same unit, period and scope on review.
 
-## Optional local calculation
+## Check the arithmetic in chat
 
-With a full install, the bundled Python 3 calculator takes only numeric arguments. The formula above works without it. From the skill folder, this fictional scenario returns 1.5 hours a month and a two-month payback.
+For a fictional process that used to take 15 minutes and now takes 5, each run saves 10 minutes. Assume 30 minutes of monthly upkeep and three hours of setup.
 
-```sh
-python3 scripts/payback.py --monthly-runs 12 --old-minutes 15 --new-minutes 5 --monthly-upkeep-hours 0.5 --setup-hours 3
-```
+| Monthly runs | Gross time back | Net after upkeep | Time to recover setup |
+| --- | --- | --- | --- |
+| 12 | 120 minutes | 90 minutes | 2 months |
+| 3 | 30 minutes | 0 minutes | No payback |
+| 2 | 20 minutes | Loss of 10 minutes | No payback |
+
+Show the calculation with the user’s actual units. If inputs are missing, identify the break-even condition. If a duration is negative or not finite, ask for a correction. Round only the final result.

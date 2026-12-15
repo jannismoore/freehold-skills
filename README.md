@@ -1,4 +1,4 @@
-# ![Freehold Founder Skills by Jannis Moore](docs/freehold.svg)
+# ![Freehold Founder Skills by Jannis Moore](docs/freehold.png)
 
 <p align="center">
   <strong>What still needs you every week, and what could run without you?</strong>
@@ -125,63 +125,19 @@ If your version uses two steps, run `/plugin marketplace add jannismoore/freehol
 | `/freehold:ai-stack-optimizer` | Compare two transcription tools without losing speaker labels. |
 | `/freehold:business-dependency-audit` | My backup dashboard uses the same feed. Test a fallback on paper. |
 
-[Browse examples and download individual skills](https://jannismoore.com/skills). No API key, connector or Freehold account is required. The optional time calculator needs Python 3. The same calculation works in chat.
+[Browse examples and download individual skills](https://jannismoore.com/skills). No API key, connector or Freehold account is required. Time savings and payback are calculated in chat.
 
 ### Other agents and individual skills
 
-Run this in your project to choose the skills you want and the agent you use.
+Use the [Skills CLI installation guide](https://skills.sh/docs/cli) with the repository **jannismoore/freehold-skills**. Choose the agent and skills you want. Automation Opportunity Finder uses the installation name `automation-first-step`.
 
-```sh
-npx skills add jannismoore/freehold-skills
-```
-
-Prefer to try a question first? [Explore the free browser tools](https://jannismoore.com/free-tools).
-
-<details>
-<summary><strong>Skills CLI</strong> · Install one skill directly from GitHub</summary>
-
-Run the command for the skill you want.
-
-```sh
-npx skills add jannismoore/freehold-skills --skill founder-absence-test
-```
-
-```sh
-npx skills add jannismoore/freehold-skills --skill automation-first-step
-```
-
-```sh
-npx skills add jannismoore/freehold-skills --skill ai-stack-optimizer
-```
-
-```sh
-npx skills add jannismoore/freehold-skills --skill business-dependency-audit
-```
-
-Automation Opportunity Finder keeps its original installation name, `automation-first-step`. Choose your agent when prompted. Try the matching question above in a new conversation. [Skills CLI documentation](https://skills.sh/docs)
-
-</details>
-
-<details>
-<summary><strong>Manual install</strong> · Copy a folder or create a ZIP</summary>
-
-Copy one folder from [skills/](skills/) into your agent’s skills directory. Keep the folder name and its `SKILL.md` together.
-
-For a client that accepts ZIP uploads, create an archive from a committed skill folder with Git. Substitute your chosen folder name in both places.
-
-```sh
-git archive --format=zip --output=founder-absence-test.zip HEAD:skills founder-absence-test
-```
-
-Upload the resulting ZIP from the repository root. Each archive contains one skill.
-
-</details>
+For manual installation, copy a complete folder from [skills](skills/) into your agent’s skills directory. Keep the guide, report and license with the instructions. For clients that accept ZIP uploads, the [Freehold tools page](https://jannismoore.com/skills) has individual downloads. The website’s automation ZIP also includes an optional offline calculator. This Claude plugin uses the calculation in the guide.
 
 ## What your AI can see
 
 The skills use context available in your chat. If there’s little to go on, your AI can make a labeled assumption or ask a short question. A fictional example is enough to get started.
 
-Each folder contains the skill, a guide and a report template. The automation folder also includes an optional offline Python calculator. No skill requires a Freehold login or sends your answers to us. Your AI provider handles the conversation under its own settings. The installer has separate telemetry settings. You decide what to share, send or change.
+Each folder contains the skill, a guide and a report template. The plugin runs without scripts. No skill requires a Freehold login or sends your answers to us. Your AI provider handles the conversation under its own settings. The installer has separate telemetry settings. You decide what to share, send or change.
 
 ## About Jannis
 
@@ -193,4 +149,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub><a href="CHANGELOG.md">0.3.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+<sub><a href="CHANGELOG.md">0.3.1</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

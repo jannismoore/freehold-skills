@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.4.2 · Text-only package
+
+- Replace the README banner with a text heading and remove the bundled icon. All four skills and the public connector are unchanged.
+
 ## 0.4.1 · Claude connector
 
 - Declare the public Freehold Intelligence server over HTTPS. No shell command, local dependency or account credential is required.

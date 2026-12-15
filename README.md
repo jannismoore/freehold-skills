@@ -1,4 +1,6 @@
-# ![Freehold Founder Skills by Jannis Moore](docs/freehold.png)
+<h1 align="center">Freehold Founder Skills</h1>
+
+<p align="center">Four practical AI skills for founders · By <a href="#about-jannis">Jannis Moore</a></p>
 
 <p align="center">
   <strong>What still needs you every week, and what could run without you?</strong>
@@ -166,4 +168,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub><a href="CHANGELOG.md">0.4.1</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+<sub><a href="CHANGELOG.md">0.4.2</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

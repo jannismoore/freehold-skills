@@ -108,27 +108,33 @@ I look at **Return** and **Independence** separately. If a change saves you thre
 
 ## Install a skill
 
-If you want to reuse a skill, choose the method that fits your AI. Each folder works on its own.
+Run this in your project to choose the skills you want and the agent you use.
+
+```sh
+npx skills add jannismoore/freehold-skills
+```
+
+Prefer to try a question first? [Explore the free browser tools](https://jannismoore.com/free-tools).
 
 <details>
-<summary><strong>Skills CLI</strong> · Install from a local checkout</summary>
+<summary><strong>Skills CLI</strong> · Install one skill directly from GitHub</summary>
 
-From the project where you want to use the skill, run one command below. Replace the path with the location of your checkout of this repository.
+Run the command for the skill you want.
 
 ```sh
-npx skills add /path/to/freehold-skills --skill founder-absence-test
+npx skills add jannismoore/freehold-skills --skill founder-absence-test
 ```
 
 ```sh
-npx skills add /path/to/freehold-skills --skill automation-first-step
+npx skills add jannismoore/freehold-skills --skill automation-first-step
 ```
 
 ```sh
-npx skills add /path/to/freehold-skills --skill ai-stack-optimizer
+npx skills add jannismoore/freehold-skills --skill ai-stack-optimizer
 ```
 
 ```sh
-npx skills add /path/to/freehold-skills --skill business-dependency-audit
+npx skills add jannismoore/freehold-skills --skill business-dependency-audit
 ```
 
 Automation Opportunity Finder keeps its original installation name, `automation-first-step`. Choose your agent when prompted. Try the matching question above in a new conversation. [Skills CLI documentation](https://skills.sh/docs)
@@ -166,4 +172,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub>Private preview · <a href="CHANGELOG.md">0.2.0</a> · All rights reserved pending a release license.</sub>
+<sub><a href="CHANGELOG.md">0.2.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

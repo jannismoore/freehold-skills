@@ -1,6 +1,7 @@
 ---
 name: founder-absence-test
 description: Plan founder time off, identify decisions that would interrupt an absence, rehearse a handoff or review a trial break. Use for founder availability and coverage, including solo businesses.
+license: MIT
 ---
 
 # Founder Absence Test

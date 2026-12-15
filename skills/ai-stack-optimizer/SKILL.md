@@ -1,6 +1,7 @@
 ---
 name: ai-stack-optimizer
 description: Review AI tools, software subscriptions, renewals and overlapping capabilities. Compare actual use, test replacement quality and build a reversible consolidation plan.
+license: MIT
 ---
 
 # AI Stack Optimizer

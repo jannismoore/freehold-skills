@@ -17,6 +17,7 @@ class ReleaseTests(unittest.TestCase):
             with self.subTest(skill=folder.name):
                 entry = (folder / "SKILL.md").read_text()
                 self.assertEqual(entry.splitlines()[1], "name: " + folder.name)
+                self.assertEqual((folder / "LICENSE").read_bytes(), (root / "LICENSE").read_bytes())
                 for target in re.findall(r'\]\((.*?)\)', entry):
                     self.assertIn(folder, (folder / target).resolve().parents)
                     self.assertTrue((folder / target).is_file())

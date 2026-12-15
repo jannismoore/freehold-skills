@@ -1,6 +1,7 @@
 ---
 name: automation-first-step
 description: Find recurring work worth eliminating, simplifying, delegating or automating. Rank opportunities, design a reversible workflow and review measured results. Use for personal routines or business processes.
+license: MIT
 ---
 
 # Automation Opportunity Finder

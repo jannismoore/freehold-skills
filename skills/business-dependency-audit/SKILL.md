@@ -1,6 +1,7 @@
 ---
 name: business-dependency-audit
 description: Trace operational single points of failure across people, providers, channels and knowledge. Check whether a backup shares the same dependency and rehearse a recovery plan without disrupting live work.
+license: MIT
 ---
 
 # Business Dependency Audit

@@ -2,6 +2,8 @@
 
 **Scope and evidence** — [period, sources, assumptions, missing evidence]
 
+**Provider check** (omit if unused) — [affected step, official source, publication and effective dates, coverage gaps, decision changed or unchanged]
+
 **First move** — [decision, why now, what would change it]
 
 | ID | Commitment and source | Last safe decision | Who can act | Missing condition | Consequence |

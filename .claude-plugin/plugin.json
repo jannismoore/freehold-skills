@@ -1,8 +1,9 @@
 {
   "name": "freehold",
-  "version": "0.3.1",
-  "description": "Rehearse a founder’s time off, prioritize automations, compare software costs and test backup plans. Get a handoff, workflow brief, switching trial or recovery plan you can revisit.",
+  "version": "0.4.0",
+  "description": "Rehearse a founder’s time off, prioritize automations, compare software costs and test backup plans. Get a handoff, workflow brief, switching trial or recovery plan with optional Freehold Intelligence checks.",
   "author": { "name": "Jannis Moore", "url": "https://jannismoore.com/about" },
+  "privacyPolicyUrl": "https://jannismoore.com/privacy",
   "homepage": "https://jannismoore.com/skills",
   "repository": "https://github.com/jannismoore/freehold-skills",
   "license": "MIT",

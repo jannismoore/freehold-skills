@@ -133,6 +133,23 @@ Use the [Skills CLI installation guide](https://skills.sh/docs/cli) with the rep
 
 For manual installation, copy a complete folder from [skills](skills/) into your agent’s skills directory. Keep the guide, report and license with the instructions. For clients that accept ZIP uploads, the [Freehold tools page](https://jannismoore.com/skills) has individual downloads. The website’s automation ZIP also includes an optional offline calculator. This Claude plugin uses the calculation in the guide.
 
+## Optional provider checks
+
+**“Before I switch, check whether a provider change would affect this plan.”**
+
+If you ask for a check and have Freehold Intelligence connected, your AI can compare selected public software notices with the audit in your conversation. The skills work without the connector. If the service is unavailable, you still get your plan and a clear indication of what remains unverified.
+
+| Skill | What to look for |
+| --- | --- |
+| AI Stack Optimizer | A change that affects the cost or timing of a switch |
+| Automation Opportunity Finder | A limit that could interrupt a workflow trial |
+| Business Dependency Audit | A change that could disrupt both the main path and its backup |
+| Founder Absence Test | A retirement date that overlaps a planned handoff |
+
+The optional public connector uses Streamable HTTP at `https://jannismoore.com/mcp/public`. No API key is required. Service rollout is pending. This release uses an existing connection if available.
+
+The check calls `get_provider_directory` and, for relevant coverage, `get_public_changes` with empty arguments. The server receives standard connection information and tool requests. Matching happens in your chat. A missing notice is inconclusive. [Privacy](https://jannismoore.com/privacy)
+
 ## What your AI can see
 
 The skills use context available in your chat. If there’s little to go on, your AI can make a labeled assumption or ask a short question. A fictional example is enough to get started.
@@ -149,4 +166,4 @@ In [Freehold](https://jannismoore.com/newsletter) I share how I set things up in
 
 ---
 
-<sub><a href="CHANGELOG.md">0.3.1</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>
+<sub><a href="CHANGELOG.md">0.4.0</a> · <a href="LICENSE">MIT License</a> · © 2026 Jannis Moore</sub>

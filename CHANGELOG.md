@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.4.0 · Optional Freehold Intelligence checks
+
+- Use an already connected public MCP server on request. Check coverage first and match notices inside the chat.
+- Include the affected step, source and uncertainty in each report. All four audits still work offline.
+
 ## 0.3.1 · Script-free directory package
 
 - Keep all four skills available at their existing paths. Calculate payback directly in chat with worked examples.
